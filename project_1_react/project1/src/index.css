@@ -1,0 +1,555 @@
+/* =====================================================
+   GLOBAL FLUID DESIGN — WEBSITE MODERN LOOK
+===================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fb;
+  line-height: 1.6;
+  color: #111;
+  padding: 20px;
+}
+
+/* Smooth Fade Animation */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section Spacing Like Real Websites */
+.section {
+  margin: 40px auto;
+  width: 100%;
+  max-width: 1200px;
+}
+
+
+/* =====================================================
+   1. DATE TIME WIDGET — PREMIUM PURPLE GLASS UI
+===================================================== */
+
+.datetime-widget {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  margin: 0 auto;
+  background: linear-gradient(145deg, rgba(150, 70, 255, 0.2), rgba(90, 20, 200, 0.25));
+  border-radius: 25px;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,0.35);
+  animation: fadeSlide 0.6s ease;
+  box-shadow: 0 8px 30px rgba(110, 0, 200, 0.28);
+  transition: 0.35s ease;
+}
+
+.datetime-widget:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(140, 40, 255, 0.45);
+}
+
+/* Heading */
+.datetime-widget h2 {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 18px;
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(255,255,255,0.35);
+}
+
+/* Inputs */
+.datetime-widget input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  font-size: 15px;
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  transition: 0.3s;
+}
+
+.datetime-widget input:focus {
+  border-color: #c5a6ff;
+  box-shadow: 0 0 12px rgba(190,140,255,0.7);
+}
+
+/* =====================================================
+   GLOBAL
+===================================================== */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0e0e16;
+  padding: 30px;
+}
+
+/* Fade animation */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================================
+   DATE-TIME WIDGET MAIN BOX
+===================================================== */
+.datetime-widget {
+  width: 100%;
+  max-width: 380px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 20px;
+
+  background: linear-gradient(135deg, rgba(138, 43, 226, 0.25), rgba(75, 0, 130, 0.25));
+  box-shadow: 0 0 25px rgba(138, 43, 226, 0.45);
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  animation: fadeSlide 0.6s ease;
+  text-align: center;
+}
+
+/* Heading */
+.datetime-widget h2 {
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255,255,255,0.4);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* =====================================================
+   INPUT FIELDS
+===================================================== */
+.datetime-widget input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  font-size: 15px;
+
+  margin-bottom: 12px;
+  transition: 0.25s;
+}
+
+.datetime-widget input:focus {
+  border-color: #bf9bff;
+  box-shadow: 0 0 12px rgba(191,155,255,0.7);
+}
+
+/* =====================================================
+   QUICK RANGE BUTTONS
+===================================================== */
+.quick-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 8px;
+}
+
+.datetime-widget .quick-btn {
+  flex: 1;
+  padding: 8px 0;
+  font-size: 13px;
+
+  background: rgba(255,255,255,0.22);
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.datetime-widget .quick-btn:hover {
+  background: rgba(255,255,255,0.35);
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   ACTION BUTTONS ROW
+===================================================== */
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Modern gradient buttons */
+.btn-group button {
+  flex: 1;
+  padding: 12px;
+
+  background: linear-gradient(135deg, rgba(168,85,247,0.9), rgba(59,130,246,0.9));
+  border: none;
+  border-radius: 13px;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: 0.3s ease;
+}
+
+.btn-group button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 25px rgba(168,85,247,0.7);
+}
+/* Button Row → All buttons in one line */
+.datetime-widget .btn-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+/* Main Buttons */
+.datetime-widget button {
+    flex: 1 1;
+    padding: 13px 19px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    margin-left: 4px;
+    display: inline-flex;
+    /* gap: 77px; */
+    margin-top: 9px;
+}
+
+/* Hover Effect */
+.datetime-widget button:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(255,255,255,0.4);
+}
+
+/* Active / Focus */
+.datetime-widget button:active {
+  transform: scale(0.96);
+}
+
+/* Quick Buttons (Chips) */
+.datetime-widget .quick-btn {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 12px;
+  color: #fff;
+  margin-right: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+/* Quick button Hover */
+.datetime-widget .quick-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+
+/* =====================================================
+   SELECTED DATE VIEW
+===================================================== */
+.selected-box {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.selected-box button {
+  margin-top: 12px;
+  padding: 10px 20px;
+
+  background: #7c3aed;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.selected-box button:hover {
+  background: #6d28d9;
+  transform: scale(1.05);
+}
+
+
+
+/* =====================================================
+   2. MULTI DOCUMENT UPLOAD — PROFESSIONAL BLUE UI
+===================================================== */
+
+.upload-box {
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 30px;
+    background: linear-gradient(to bottom right, #f8fbff, #e5eeff);
+    border-radius: 20px;
+    border: 1px solid #bdd3ff;
+    box-shadow: 0 8px 28px rgba(20,80,255,0.15);
+    animation: fadeSlide 0.6s ease;
+    margin-top: 43px;
+}
+
+.upload-box h3 {
+  text-align: center;
+  font-size: 24px;
+  color: #003cbb;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* Upload Drop Zone */
+.upload-area {
+    /* padding: 32px; */
+    border-radius: 16px;
+    /* border: 2px dashed #597bff; */
+    background: #f6f9ff;
+    text-align: center;
+    cursor: pointer;
+    color: #4b5563;
+    font-size: 16px;
+    transition: 0.35s;
+}
+
+.upload-area:hover {
+  background: #ebf2ff;
+  border-color: #003cbb;
+  transform: scale(1.02);
+}
+
+/* Clear All */
+.clear-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: #d72638;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  transform: scale(1.03);
+  background: #b11f2e;
+}
+
+/* File Item List */
+.file-item {
+  background: white;
+  padding: 14px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 1px solid #d8e4ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove-btn {
+  background: #ff4747;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #d80000;
+}
+
+
+/* =====================================================
+   3. FIREBASE NOTIFICATION — PREMIUM GREEN UI
+===================================================== */
+
+.firebase-box {
+    /* width: 100%; */
+    max-width: 800px;
+    padding: 30px;
+    margin: 0 auto;
+    background: linear-gradient(160deg, #f1fff7, #e0ffef);
+    border-radius: 20px;
+    border: 1px solid #b8f4d3;
+    box-shadow: 0 8px 24px rgba(0,180,100,0.20);
+    animation: fadeSlide 0.6s ease;
+    margin-top: 30px;
+}
+
+.firebase-box h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #006633;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* Buttons */
+.notify-btn, .test-btn {
+    /* width: 100%; */
+    padding: 12px;
+    margin-bottom: 59px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #02bf72, #00995f);
+    cursor: pointer;
+    transition: 0.3s ease;
+    /* align-items: center; */
+    margin-left: 269px;
+}
+
+.notify-btn:hover,
+.test-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(0,200,100,0.55);
+}
+
+/* Token Box */
+.token-box {
+  background: #eafff3;
+  padding: 18px;
+  border-radius: 15px;
+  border-left: 6px solid #00a85f;
+  color: #005c35;
+  font-size: 15px;
+  font-weight: 600;
+}
+/* =====================================================
+   GLOBAL ANIMATION
+===================================================== */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================================
+   CHART WIDGET STYLING
+===================================================== */
+
+.chart-widget {
+    width: 100%;
+    /* max-width: 900px; */
+    margin: 0 auto;
+    background: linear-gradient(135deg, #f4f7ff, #e9efff);
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 80, 0.15);
+    border: 1px solid #d2dbff;
+    animation: fadeSlide 0.6s ease-in-out;
+    margin-top: 50px;
+}
+
+/* Widget Header */
+.chart-widget h2 {
+  text-align: center;
+  color: #2a3d8f;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+/* Filters Container */
+.chart-widget .filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* Dropdown & Date Inputs */
+.chart-widget select,
+.chart-widget input[type="date"] {
+  border: 1px solid #c3ccff;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff;
+  color: #344054;
+  font-size: 14px;
+  width: 160px;
+  box-shadow: 0 3px 12px rgba(0, 0, 100, 0.08);
+  transition: 0.25s ease;
+}
+
+.chart-widget select:focus,
+.chart-widget input[type="date"]:focus {
+  border-color: #657dff;
+  box-shadow: 0 0 12px rgba(101, 125, 255, 0.4);
+}
+
+/* =====================================================
+   CHART CENTERING CONTAINER
+===================================================== */
+
+.chart-holder {
+  width: 100%;
+  display: flex;
+  justify-content: center;      /* Horizontal Center */
+  align-items: center;          /* Vertical Center */
+  padding: 22px;
+  min-height: 330px;
+  overflow-x: auto;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid #dbe1ff;
+  box-shadow: inset 0 0 12px rgba(0, 0, 85, 0.05);
+}
+
+/* Chart Tooltip Fix (Recharts default look improved) */
+.recharts-default-tooltip {
+  background: #ffffff !important;
+  border: 1px solid #c5cffe !important;
+  border-radius: 8px !important;
+  padding: 8px !important;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1) !important;
+}
